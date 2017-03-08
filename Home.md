@@ -12,10 +12,15 @@
  * Une fois pickup, il n'est plus sur la liste des gens à ramasser
  * Possibilité d'ajouter des points de pick up intéresants
 
-[http://imgur.com/JNuhygv](http://imgur.com/JNuhygv)
-
-# Données à intégrer
+# Data
+## Données à intégrer
  * Stationnements publics
  * Espaces de stationnement de la ville 
  * On retourne le point le plus proche entre le hichhiker et le driver lorsque le driver choisit un pick up
 
+## Structure des données 
+
+
+# Liens utiles
+[http://imgur.com/JNuhygv](http://imgur.com/JNuhygv)
+API Key : 
