@@ -19,11 +19,13 @@
  * On retourne le point le plus proche entre le hichhiker et le driver lorsque le driver choisit un pick up
 
 ## Structure des données 
-
+ * Le hitchhiker 
 
 # Liens utiles
 [http://imgur.com/JNuhygv](http://imgur.com/JNuhygv)
 
 [http://imgur.com/a/SjZxE](http://imgur.com/a/SjZxE)
+
+[http://imgur.com/pTmFYMu](http://imgur.com/pTmFYMu)
 
 API Key : AIzaSyAgZbwwaHqgIt6MafJRI-yM_l3io2wzErw
