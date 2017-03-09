@@ -24,6 +24,10 @@
 # Liens utiles
 [Outil pour creation de CSS](http://enjoycss.com)
 
+[Reponse vocale](https://responsivevoice.org/)
+
+[Reconnaissance vocale](https://www.talater.com/annyang/ )
+
 [http://imgur.com/JNuhygv](http://imgur.com/JNuhygv)
 
 [http://imgur.com/a/SjZxE](http://imgur.com/a/SjZxE)
